@@ -2,4 +2,4 @@ Welcome to the DeepJS projet wiki - a support for neural networks demonstration.
 
 |                            About DeepJS                           |           Documentation           |
 |:-----------------------------------------------------------------:|:---------------------------------:|
-| [Why we made it](https://github.com/deep-js/DeepJS/wiki/About.md) | Support for users and developpers |
+| [Why we made it](https://github.com/deep-js/DeepJS/wiki/About) | Support for users and developpers |
