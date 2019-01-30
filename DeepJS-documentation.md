@@ -1,4 +1,4 @@
-[HOME](https://github.com/deep-js/DeepJS/wiki) > DOCUMENTATION
+**[HOME](https://github.com/deep-js/DeepJS/wiki) > DOCUMENTATION**
 
 # 1 - Datasets
 * [Export a dataset](https://github.com/deep-js/DeepJS/wiki/Export-dataset)
