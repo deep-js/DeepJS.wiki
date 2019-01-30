@@ -1,0 +1,1 @@
+DeepJS is an Angular project made to help Deep Learning scientists with their demonstrations.
