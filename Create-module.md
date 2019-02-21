@@ -27,7 +27,15 @@ export interface TypeInputPresenter extends InputPresenter{
   //some methods to implements
 }
 ```
-**Replace Type by the name given before**
+**Replace Type by the name given before.**
+
+6. In the folder src/api/core/demo/input create a file **type-input.d.ts**
+7. Write this code inside (export new interfaces created just before) : 
+```
+export * from './type-input/type-input.presenter'
+export * from './type-input/type-input.component'
+```
+#### Interfaces are created
 
 ### 2. Create a new angular component 
 1. open cmd
