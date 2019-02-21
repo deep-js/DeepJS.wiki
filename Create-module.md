@@ -8,7 +8,7 @@
 2. Create a folder called : **_type_-input** where _type_ is the type of the input (ex: _image_-input, _sound_-input, ...)
 3. Create 2 typescript files inside : **type-input.component.ts** and **type-input.presenter.ts**
 4. Write this code in the **type-input.component.ts** file: 
-```
+```Typescript
 import {InputComponent} from '../input.component';
 import { TypeInputPresenter } from './type-input.presenter';
 
@@ -20,7 +20,7 @@ export interface TypeInputComponent extends InputComponent{
 **Replace Type by the name given before.**
 
 5. Write this code in the **type-input.presenter.ts** file : 
-```
+```Typescript
 import {InputPresenter} from '../input.presenter';
 
 export interface TypeInputPresenter extends InputPresenter{
@@ -31,7 +31,7 @@ export interface TypeInputPresenter extends InputPresenter{
 
 6. In the folder src/api/core/demo/input create a file **type-input.d.ts**
 7. Write this code inside (export new interfaces created just before) : 
-```
+```Typescript
 export * from './type-input/type-input.presenter'
 export * from './type-input/type-input.component'
 ```
