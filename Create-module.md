@@ -3,7 +3,7 @@
 
 # Create a new type of Input (sound, text, etc.)
 
-## 1. create a new angular component 
+### 1. Create a new angular component 
 1. open cmd
 2. go in src/app/demo/input
 3. command to generate a new component : ng generate component component_name
