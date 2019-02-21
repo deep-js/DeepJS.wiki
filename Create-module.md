@@ -3,7 +3,7 @@
 
 # Create a new type of Input (sound, text, etc.)
 
-### 1. Create the new interface in the API
+## 1. Create the new interface in the API
 1. Go in src/api/core/demo/input
 2. Create a folder called : **_type_-input** where _type_ is the type of the input (ex: _image_-input, _sound_-input, ...)
 3. Create 2 typescript files inside : **type-input.component.ts** and **type-input.presenter.ts**
@@ -35,9 +35,9 @@ export interface TypeInputPresenter extends InputPresenter{
 export * from './type-input/type-input.presenter'
 export * from './type-input/type-input.component'
 ```
-#### Interfaces are created
+### Interfaces are created
 
-### 2. Create a new angular component 
+## 2. Create a new angular component 
 1. open cmd
 2. go in src/app/demo/input
 3. command to generate a new component : ng generate component component_name
