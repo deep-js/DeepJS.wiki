@@ -10,7 +10,7 @@
 4. Write this code in the **type-input.component.ts** file: 
 ```
 import {InputComponent} from '../input.component';
-import { TypeInputPresenter } from './json-input.presenter';
+import { TypeInputPresenter } from './type-input.presenter';
 
 export interface TypeInputComponent extends InputComponent{
 	getPresenter():TypeInputPresenter;
