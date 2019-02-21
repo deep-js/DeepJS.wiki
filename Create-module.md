@@ -127,7 +127,7 @@ export interface TypeModelComponent extends ModelComponent{
 ```
 **Replace Type by the name given before.**
 
-5. Write this code in the **type-Model.presenter.ts** file : 
+5. Write this code in the **type-model.presenter.ts** file : 
 ```Typescript
 import {ModelPresenter} from '../model.presenter';
 
