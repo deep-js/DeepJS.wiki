@@ -108,6 +108,6 @@ private mapSons = new Map()
 entryComponents: [JsonInputComponentImpl, ImageInputComponentImpl, JSONModelComponentImpl, TSModelComponentImpl, TypeInputComponentImpl],
 ```
 
-### Now you can create the component visual in the file _type-input.component.ts_ and create your component behaviour in the file _type-input.presenter.ts_ 
+### Now you can implement your component 
 
 # Create a new type of Model
