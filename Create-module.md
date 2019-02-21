@@ -204,8 +204,8 @@ import {TypeModelComponentImpl} from './type-model/type-model.component';
 - add it to the map to make it available : 
 ```Typescript
 private mapSons = new Map()
-    .set("image", ImageInputComponentImpl)
-    .set("json", JsonInputComponentImpl)
+    .set("json", JSONModelComponentImpl)
+    .set("typescript", TSModelComponentImpl)
     .set("type", TypeModelComponentImpl);
 ```
 
