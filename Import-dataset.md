@@ -2,6 +2,8 @@
 
 
 # Importation JSON
+For import one dataset which is in json, you should insert your data in the text box bellow :
+[[pictures/inputJson.png]]
 
 # Importation Image
 
