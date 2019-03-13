@@ -2,11 +2,9 @@
 
 # Modify a JSON model
 
-1. Select the "json" type on the button above the text area of the model definition section.
-2. Click on the "sélect. fichiers" button and after this browse to your file that is the model you want and click on the "open" button.
-3. I don't know what happens next ¯\_(ツ)_/¯
+We don't recommend you to modify the JSON file by yourself. On the contrary you should modify directly the source that produced the JSON model. Either the Python model or the Typescript model. 
 
-# Modify a typescript model
+# Modify a Typescript model
 
 1. Select the "typescript" type on the button above the text area of the model definition section.
 2. You can either modify the initial model by typing in the text area or copy and paste your own model in the same text area. 
