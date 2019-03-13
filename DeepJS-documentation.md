@@ -9,7 +9,7 @@
 * [Export a model](https://github.com/deep-js/DeepJS/wiki/Export-model)
 * [Import a model](https://github.com/deep-js/DeepJS/wiki/Import-model)
 * [Modify a model](https://github.com/deep-js/DeepJS/wiki/Modify-model)
-* [Modify the training parameters] (https://github.com/deep-js/DeepJS/wiki/Training-parameters)
+* [Modify the training parameters](https://github.com/deep-js/DeepJS/wiki/Training-parameters)
 # 3 - Modules
 * [Create a module](https://github.com/deep-js/DeepJS/wiki/Create-module)
 * [Export a module](https://github.com/deep-js/DeepJS/wiki/Export-module)
