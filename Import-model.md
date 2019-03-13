@@ -2,7 +2,7 @@
 
 # Import a JSON model
 
-Soit avoir déjà importer le model en typescript et l'avoir "save" pour récupérer les fichiers nécessaires .json et .weights.bin. Soit avoir transformer son modèle de tensorflow de l'implémentation Python vers tensorflow.js à l'aide de la librairie TensorFlow.js converter : https://www.tensorflow.org/js/guide/conversion
+Before importing a JSON model you either need to export the typescript model with the Tensorflow model.save() method to get the necessary files 1 in .json and another .weights.bin, or converting a Tensorflow model from the Python implementation using the TensorFlow.js library converter : https://www.tensorflow.org/js/guide/conversion
 
 1. Select the "json" type on the button above the text area of the model definition section.
 2. Click on the "Browse" button. 
