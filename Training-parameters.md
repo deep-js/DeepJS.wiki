@@ -12,3 +12,5 @@ https://js.tensorflow.org/api/latest/#tf.LayersModel.fit
 ## How to modify the parameters
 
 Before clicking the "train" button you can modify the values of the parameters in the text area, but be careful of the syntax.
+
+<kbd>![trainingParameters](https://github.com/deep-js/DeepJS/wiki/pictures/trainingParameters.png)</kbd>
