@@ -6,8 +6,8 @@ Before exporting a dataset you must [import a dataset.](https://github.com/deep-
 
 1. Click on the "Train" button as shown in the image below.
 
-![truc](https://github.com/deep-js/DeepJS/wiki/pictures/trainButton.png)
+<kbd>![truc](https://github.com/deep-js/DeepJS/wiki/pictures/trainButton.png)</kbd>
 
 2. You just have to click on the "Export JSON" button and a file named "export.json" will be downloaded.
 
-![truc](https://github.com/deep-js/DeepJS/wiki/pictures/exportDataset.png)
+<kbd>![truc](https://github.com/deep-js/DeepJS/wiki/pictures/exportDataset.png)</kbd>
