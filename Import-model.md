@@ -6,13 +6,24 @@ Before importing a JSON model you either need to export the typescript model wit
 
 1. Select the "json" type on the button above the text area of the model definition section.
 
-<kbd>![jsonInputButton](https://github.com/deep-js/DeepJS/wiki/pictures/jsonInputButton.png)</kbd>
+<kbd>![jsonModelButton](https://github.com/deep-js/DeepJS/wiki/pictures/jsonModelButton.png)</kbd>
 
-2. Click on the "Browse" button. 
+2. Click on the "Browse" button.
+
+<kbd>![jsonModelChoose](https://github.com/deep-js/DeepJS/wiki/pictures/jsonModelChoose.png)</kbd>
+ 
 3. Select your model that need to be a .json file and your .weights.bin file.
 4. Click on the "Open" button.
+
+<kbd>![jsonModelOpen](https://github.com/deep-js/DeepJS/wiki/pictures/jsonModelOpen.png)</kbd>
+
 
 # Import a Typescript model
 
 1. Select the "typescript" type on the button above the text area of the model definition section.
+
+<kbd>![typescriptModelButton](https://github.com/deep-js/DeepJS/wiki/pictures/typescriptModelButton.png)</kbd>
+
 2. You can either modify the initial model by typing in the text area or copy and paste your own model in the same text area. 
+
+<kbd>![typescriptModelModify](https://github.com/deep-js/DeepJS/wiki/pictures/typescriptModelModify.png)</kbd>
